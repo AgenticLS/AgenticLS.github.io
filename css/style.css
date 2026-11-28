@@ -194,7 +194,7 @@ section.block.alt { background: var(--bg-alt); }
 .people.speaker-row .person { grid-column: span 2; }
 .people.speaker-row .person:nth-child(4) { grid-column: 2 / span 2; }
 .people.organizer-row { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px 12px; }
-.people.organizer-row .staff-chair { grid-column: 1 / -1; }
+.people.organizer-row .staff-chair { grid-column: 1; }
 @media (max-width: 900px) {
   .people { grid-template-columns: repeat(3, 1fr); }
   .people.organizer-row { grid-template-columns: repeat(4, 1fr); }
