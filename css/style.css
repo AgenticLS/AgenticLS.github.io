@@ -225,6 +225,8 @@ section.block.alt { background: var(--bg-alt); }
 .schedule td.time { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); width: 130px; }
 .schedule tr.session td { background: var(--brand-soft); font-weight: 700; color: var(--brand-dark); }
 .schedule tr.session td .sublabel { font-weight: 500; color: var(--brand-dark); opacity:.8; }
+.schedule .panel-topics { margin: .5em 0 0; padding-left: 1.4em; font-weight: 400; }
+.schedule .panel-topics li + li { margin-top: .5em; }
 .schedule .who { font-weight: 600; }
 .schedule .aff { color: var(--ink-soft); font-size: .88rem; }
 .schedule .topic { color: var(--ink-soft); font-size: .88rem; }
